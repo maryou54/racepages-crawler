@@ -1,0 +1,7 @@
+{"races": [
+ {"id": "agra-taj-half-marathon-2027", "name": "Agra Taj Half Marathon 2027", "url": "https://runnersduniya.com/event/agra-taj-half-marathon",
+  "city": "Agra", "start_date": "2027-02-14", "distances": ["3 km", "5 km", "10 km", "21.0975 km"], "event_type": "half_marathon"},
+ {"id": "moved-race", "name": "Agra Taj Half Marathon 2027", "url": "https://example.org/moved", "city": "Agra", "start_date": "2027-02-14"},
+ {"id": "gone-race", "name": "Gone Run 2027", "url": "https://example.org/gone", "city": "Pune", "start_date": "2027-02-14"},
+ {"id": "old-race", "name": "Old Run 2025", "url": "https://example.org/old", "city": "Pune", "start_date": "2025-02-14"}
+]}

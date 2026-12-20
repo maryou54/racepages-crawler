@@ -1,0 +1,2 @@
+pycountry>=23.12
+certifi>=2024.2.2

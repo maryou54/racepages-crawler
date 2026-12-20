@@ -1,0 +1,2 @@
+# Stdlib-only worker: shared helpers use urllib; JSON-LD is parsed with json + re.
+certifi>=2024.2.2

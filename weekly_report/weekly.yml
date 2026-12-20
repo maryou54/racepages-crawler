@@ -1,0 +1,78 @@
+# The India weekly check on GitHub's machines. Goes in .github/workflows/weekly.yml.
+# Runs by itself every Sunday night; Actions > Weekly check > Run workflow runs it now.
+# The report is saved in reports/<date>/; next week's comparison data in state/weekly/<date>/.
+name: Weekly check
+
+on:
+  schedule:
+    - cron: "17 2 * * 1"  # Mon 02:17 UTC = Sun 9:17 pm New York (10:17 pm in summer)
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "full = the whole check (about 2 hours). setup test = only check the keys and settings (2 minutes)."
+        type: choice
+        options: ["full", "setup test"]
+        default: "full"
+      search:
+        description: "Search again for missing races (uses Tavily credits)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-check
+  cancel-in-progress: false
+
+jobs:
+  weekly:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - name: Get this repo
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Stop unless this repo is private
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          private="$(gh api "repos/$GITHUB_REPOSITORY" --jq .private 2>/dev/null || echo unknown)"
+          if [ "$private" != "true" ]; then
+            echo "::error::This repo isn't private (or GitHub couldn't say). The reports hold company data: make it private in Settings, then run this again."
+            exit 1
+          fi
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Unpack kit.zip
+        run: |
+          if [ ! -f kit.zip ]; then
+            echo "::error::kit.zip isn't in this repo. Upload it with Add file > Upload files."
+            exit 1
+          fi
+          rm -rf kit && unzip -q kit.zip -d kit
+
+      - name: Weekly check
+        env:
+          CRAWLERS_REPO_TOKEN: ${{ secrets.CRAWLERS_REPO_TOKEN }}
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          MODE: ${{ inputs.mode || 'full' }}
+          SEARCH: ${{ github.event_name == 'schedule' || inputs.search }}
+        run: bash kit/ci/weekly_ci.sh
+
+      - name: Save the report in this repo
+        if: always()
+        env:
+          PUSH_TOKEN: ${{ github.token }}
+          CRAWLERS_REPO_TOKEN: ${{ secrets.CRAWLERS_REPO_TOKEN }}
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          MODE: ${{ inputs.mode || 'full' }}
+        run: |
+          if [ -f kit/ci/save_results.sh ]; then bash kit/ci/save_results.sh; else echo "Nothing to save."; fi

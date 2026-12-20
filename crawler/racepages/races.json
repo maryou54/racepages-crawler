@@ -1,0 +1,1334 @@
+{
+ "checked": "2026-12-01",
+ "how": "Each race was found by a web search, then its name, date and city were checked by hand against the words on the race's own page (Dec 2026). Organizers are listed only where the page names an organization as organizer, never a person or a ticketing website.",
+ "races": [
+  {
+   "id": "agra-taj-half-marathon-2027",
+   "name": "Agra Taj Half Marathon 2027",
+   "url": "https://runnersduniya.com/event/agra-taj-half-marathon",
+   "city": "Agra",
+   "start_date": "2027-02-14",
+   "event_type": "half_marathon",
+   "organizer": "Agra Sports Foundation"
+  },
+  {
+   "id": "auroville-marathon-2027",
+   "name": "Auroville Marathon 2027",
+   "url": "https://www.aurovillemarathon.com/register",
+   "city": "Auroville",
+   "start_date": "2027-02-14",
+   "event_type": "marathon",
+   "distances": [
+    "10 km",
+    "21.0975 km",
+    "42.195 km"
+   ],
+   "distances_from": "https://www.aurovillemarathon.com/",
+   "organizer": "Auroville Runners"
+  },
+  {
+   "id": "bansal-pankh-marathon-bhopal-2027",
+   "name": "Bansal Pankh Marathon Bhopal 2027",
+   "url": "https://bansalpankhmarathon.com/full-marathon",
+   "city": "Bhopal",
+   "start_date": "2027-02-14",
+   "event_type": "marathon"
+  },
+  {
+   "id": "bansal-pankh-half-marathon-indore-2027",
+   "name": "Bansal Pankh Half Marathon Indore 2027",
+   "url": "https://bansalpankhmarathon.com/indore-half-marathon-21-09-km",
+   "city": "Indore",
+   "start_date": "2027-01-17",
+   "event_type": "half_marathon"
+  },
+  {
+   "id": "bhakti-shakti-cyclothon-2027",
+   "name": "Bhakti Shakti Cyclothon 2027",
+   "url": "https://konfhub.com/bscyc2027",
+   "city": "Pimpri-Chinchwad",
+   "start_date": "2027-01-31",
+   "event_type": "cycling"
+  },
+  {
+   "id": "bharat-race-ahmedabad-2027",
+   "name": "Bharat Race Ahmedabad 2027",
+   "url": "https://bharatrace.com/Forms/Public/UpcomingEvents",
+   "city": "Ahmedabad",
+   "start_date": "2027-01-17",
+   "event_type": "other"
+  },
+  {
+   "id": "bharat-race-hyderabad-2027",
+   "name": "Bharat Race Hyderabad 2027",
+   "url": "https://bharatrace.com/Forms/Public/UpcomingEvents",
+   "city": "Hyderabad",
+   "start_date": "2027-01-31",
+   "event_type": "other"
+  },
+  {
+   "id": "bharat-race-bengaluru-2027",
+   "name": "Bharat Race Bengaluru 2027",
+   "url": "https://bharatrace.com/Forms/Public/UpcomingEvents",
+   "city": "Bengaluru",
+   "start_date": "2027-02-14",
+   "event_type": "other"
+  },
+  {
+   "id": "bharat-race-pune-2027",
+   "name": "Bharat Race Pune 2027",
+   "url": "https://bharatrace.com/Forms/Public/UpcomingEvents",
+   "city": "Pune",
+   "start_date": "2027-02-28",
+   "event_type": "other"
+  },
+  {
+   "id": "bodhgaya-marathon-2027",
+   "name": "Bodhgaya Marathon - Run for Global Peace 2027",
+   "url": "https://runrun.fr/en/runs/bodhgaya-marathon-run-for-global-peace",
+   "city": "Bodhgaya",
+   "start_date": "2027-02-14",
+   "event_type": "marathon"
+  },
+  {
+   "id": "bsf-bordermen-marathon-2027",
+   "name": "BSF Bordermen Marathon 2027",
+   "url": "https://evantik.runizen.com/e/bordermen-marathon-2027",
+   "city": "Amritsar",
+   "start_date": "2027-02-28",
+   "event_type": "marathon",
+   "organizer": "Border Security Force (BSF)"
+  },
+  {
+   "id": "powai-run-2027",
+   "name": "Powai Run 2027",
+   "url": "https://www.powairun.com",
+   "city": "Mumbai",
+   "start_date": "2027-01-10",
+   "event_type": "other",
+   "distances": [
+    "4 km",
+    "10 km"
+   ]
+  },
+  {
+   "id": "carysil-bhavnagar-marathon-2027",
+   "name": "Carysil Bhavnagar Marathon 2027",
+   "url": "https://konfhub.com/carysil-bhavnagar-marathon-280227",
+   "city": "Bhavnagar",
+   "start_date": "2027-02-28",
+   "event_type": "marathon"
+  },
+  {
+   "id": "chase10k-gurugram-2027",
+   "name": "Chase10K Gurugram 2027",
+   "url": "https://endurace.pro/events/india/gurugram/running/ifinish-chase-10k-gurugram-c10g",
+   "city": "Gurugram",
+   "start_date": "2027-04-04",
+   "event_type": "other",
+   "distances": [
+    "5 km",
+    "10 km"
+   ],
+   "organizer": "Chasers Group"
+  },
+  {
+   "id": "coimbatore-backyard-ultra-2027",
+   "name": "Coimbatore Backyard Ultra 2027",
+   "url": "https://battlegroundindia.odoo.com/coimbatorebackyardultra",
+   "city": "Coimbatore",
+   "start_date": "2027-01-30",
+   "event_type": "ultra",
+   "organizer": "Battle Ground"
+  },
+  {
+   "id": "dadi-prakashmani-abu-half-marathon-2027",
+   "name": "Dadi Prakashmani Abu Half Marathon 2027",
+   "url": "https://trainpacia.com/en-US/events/dadi-prakashmani-half-2027",
+   "city": "Mount Abu",
+   "start_date": "2027-08-10",
+   "event_type": "half_marathon"
+  },
+  {
+   "id": "den-den-open-sea-swimming-2027",
+   "name": "Den Den International Open Sea Swimming Championship 2027",
+   "url": "https://www.kibisports.com/events/den-den-international-open-sea-swimming-championship-2027-406",
+   "city": "Mangaluru",
+   "start_date": "2027-01-26",
+   "event_type": "other",
+   "organizer": "Mangalore Surf Club"
+  },
+  {
+   "id": "dharwad-triathlon-2027",
+   "name": "Dharwad Triathlon 2027",
+   "url": "https://endurace.pro/events/india/dharwad/adventure/zenmountain-dharwad-triathlon-dharwad-triathlon",
+   "city": "Dharwad",
+   "start_date": "2027-01-09",
+   "event_type": "triathlon",
+   "organizer": "BMF Trails"
+  },
+  {
+   "id": "dunes-ultra-2027",
+   "name": "Dunes Ultra 2027",
+   "url": "https://ultracyclingraces.com/races/dunes-ultra-2027",
+   "city": "Jaipur",
+   "start_date": "2027-02-08",
+   "event_type": "cycling"
+  },
+  {
+   "id": "federal-bank-kochi-marathon-2027",
+   "name": "Federal Bank Kochi Marathon 2027",
+   "url": "https://wishcards.in/events/sports/federal-bank-kochi-marathon-2027",
+   "city": "Kochi",
+   "start_date": "2027-02-14",
+   "event_type": "marathon"
+  },
+  {
+   "id": "fhs-holystico-run-2027",
+   "name": "FHS Holystico Run 2027",
+   "url": "https://racemart.in/events/fhs-holystico-run-2027",
+   "city": "Pune",
+   "start_date": "2027-08-08",
+   "event_type": "half_marathon",
+   "distances": [
+    "3 km",
+    "5 km",
+    "10 km",
+    "21.0975 km"
+   ]
+  },
+  {
+   "id": "fit-vadodara-rhythm-run-2027",
+   "name": "Fit Vadodara Rhythm Run 2027",
+   "url": "https://www.runindia.in/events/bxlbzMhiqmmwCGFSys9shw",
+   "city": "Vadodara",
+   "start_date": "2027-01-10",
+   "event_type": "other",
+   "distances": [
+    "5 km"
+   ]
+  },
+  {
+   "id": "goa-marathon-2027",
+   "name": "Putzmeister Goa Marathon 2027",
+   "url": "https://goamarathon.org",
+   "city": "Panaji",
+   "start_date": "2027-01-24",
+   "event_type": "marathon"
+  },
+  {
+   "id": "great-himalayan-running-festival-2027",
+   "name": "Great Himalayan Running Festival 2027",
+   "url": "https://feetandpedals.com/discover/great-himalayan-running-festival-2027-manali-gffjig",
+   "city": "Manali",
+   "start_date": "2027-06-19",
+   "event_type": "trail",
+   "end_date": "2027-06-27",
+   "organizer": "The Hell Race"
+  },
+  {
+   "id": "greenfit-half-marathon-2027",
+   "name": "GreenFit Half Marathon 2027",
+   "url": "https://greenfitmarathon.com",
+   "city": "Jaipur",
+   "start_date": "2027-09-26",
+   "event_type": "half_marathon"
+  },
+  {
+   "id": "gtech-marathon-2027",
+   "name": "GTECH Marathon 2027",
+   "url": "https://eventsaroundme.in/event/d5bbcc5b-5a63-4ebc-9fa9-17ecd1cd414e",
+   "city": "Thiruvananthapuram",
+   "start_date": "2027-01-31",
+   "event_type": "half_marathon",
+   "distances": [
+    "5 km",
+    "10 km",
+    "21.0975 km"
+   ]
+  },
+  {
+   "id": "guwahati-international-marathon-2027",
+   "name": "Guwahati International Marathon 2027",
+   "url": "https://www.guwahatiinternationalmarathon.org",
+   "city": "Guwahati",
+   "start_date": "2027-02-07",
+   "event_type": "marathon",
+   "distances": [
+    "1.5 km",
+    "5 km",
+    "10 km",
+    "21 km",
+    "42.195 km"
+   ]
+  },
+  {
+   "id": "hcl-cyclothon-bengaluru-2027",
+   "name": "HCL Cyclothon Bengaluru 2027",
+   "url": "https://endurace.pro/events/india/bengaluru/cycling/zenmountain-hcl-cyclothon-bengaluru-hcl-cyclothon-bengaluru",
+   "city": "Bengaluru",
+   "start_date": "2027-02-07",
+   "event_type": "cycling",
+   "organizer": "HCL Cyclothon"
+  },
+  {
+   "id": "hcl-cyclothon-noida-2027",
+   "name": "HCL Cyclothon Noida 2027",
+   "url": "https://endurace.pro/events/india/noida/cycling/zenmountain-hcl-cyclothon-noida-hcl-cyclothon-noida",
+   "city": "Noida",
+   "start_date": "2027-03-14",
+   "event_type": "cycling",
+   "organizer": "HCL Cyclothon"
+  },
+  {
+   "id": "himalayan-100-mile-stage-race-2027",
+   "name": "Himalayan 100 Mile Stage Race 2027",
+   "url": "https://himalayan.com/events/detailed-itinerary",
+   "city": "Maneybhanjang",
+   "start_date": "2027-10-24",
+   "event_type": "ultra",
+   "end_date": "2027-10-28"
+  },
+  {
+   "id": "iem-uem-kolkata-marathon-2027",
+   "name": "IEM-UEM Kolkata Marathon 2027",
+   "url": "https://trainpacia.com/en-US/events/iem-uem-kolkata-marathon-2027",
+   "city": "Kolkata",
+   "start_date": "2027-02-21",
+   "event_type": "marathon"
+  },
+  {
+   "id": "india-backyard-ultra-2027",
+   "name": "India Backyard Ultra 2027",
+   "url": "https://bigsbackyardultra.com/races/india-backyard-ultra",
+   "city": "Gurugram",
+   "start_date": "2027-02-13",
+   "event_type": "ultra"
+  },
+  {
+   "id": "jbg-aravalli-ultra-2027",
+   "name": "JBG Aravalli Ultra 2027",
+   "url": "https://ultraracecalendar.com/events/10595/jbg-aravalli-ultra",
+   "city": "Ambaji",
+   "start_date": "2027-02-28",
+   "event_type": "ultra"
+  },
+  {
+   "id": "kanyakumari-coastal-run-2027",
+   "name": "Kanyakumari Coastal Run 2027",
+   "url": "https://www.kanyakumaricoastalrun.com",
+   "city": "Kanyakumari",
+   "start_date": "2027-01-17",
+   "event_type": "other",
+   "distances": [
+    "5 km",
+    "10 km"
+   ],
+   "organizer": "Voxforem Technologies and the Centre for Development and Education"
+  },
+  {
+   "id": "kisna-diamond-marathon-2027",
+   "name": "KISNA Diamond Marathon 2027",
+   "url": "https://konfhub.com/kdm2027",
+   "city": "Mumbai",
+   "start_date": "2027-01-10",
+   "event_type": "other",
+   "organizer": "Hari Krishna Group"
+  },
+  {
+   "id": "kollidam-triathlon-swimathon-2027",
+   "name": "Kollidam Triathlon and Swimathon 2027",
+   "url": "https://endurace.pro/events/india/chidambaram/triathlon/kollidam-triathlon-swimathon-2027",
+   "city": "Chidambaram",
+   "start_date": "2027-01-23",
+   "event_type": "triathlon",
+   "organizer": "Shreena Wellness Academy"
+  },
+  {
+   "id": "konkan-beach-marathon-2027",
+   "name": "Konkan Beach Marathon 2027",
+   "url": "https://www.asiaruncalendar.com/events/india/konkan-beach-marathon-2027-nagaon-maharashtra",
+   "city": "Nagaon",
+   "start_date": "2027-01-24",
+   "event_type": "marathon",
+   "organizer": "RunBuddies Club"
+  },
+  {
+   "id": "kozhikode-marathon-2027",
+   "name": "Kozhikode Marathon 2027",
+   "url": "https://www.kozhikodemarathon.in",
+   "city": "Kozhikode",
+   "start_date": "2027-01-10",
+   "event_type": "half_marathon",
+   "organizer": "Mathrubhumi"
+  },
+  {
+   "id": "la-ultra-the-high-2027",
+   "name": "La Ultra The High 2027",
+   "url": "https://ultratlas.com/en/races/la-ultra-the-high",
+   "city": "Leh",
+   "start_date": "2027-08-23",
+   "event_type": "ultra",
+   "end_date": "2027-08-28"
+  },
+  {
+   "id": "lahaul-marathon-2027",
+   "name": "Lahaul Marathon 2027",
+   "url": "https://www.asiaruncalendar.com/events/india/lahaul-marathon-2027-jispa-himachal-pradesh-india",
+   "city": "Jispa",
+   "start_date": "2027-08-08",
+   "event_type": "marathon",
+   "organizer": "Lahaul Marathon"
+  },
+  {
+   "id": "lohpurush-70-3-bhopal-2027",
+   "name": "Lohpurush 70.3 Bhopal Triathlon and Duathlon 2027",
+   "url": "https://www.lohpurush70-3.com/duathalon",
+   "city": "Bhopal",
+   "start_date": "2027-02-07",
+   "event_type": "triathlon",
+   "organizer": "Bhopal Runners"
+  },
+  {
+   "id": "mangalore-womens-run-2027",
+   "name": "Mangalore Women's Run 2027",
+   "url": "https://raceiq.in/mwr",
+   "city": "Mangaluru",
+   "start_date": "2027-01-31",
+   "event_type": "other",
+   "distances": [
+    "3 km",
+    "5 km"
+   ]
+  },
+  {
+   "id": "miles-kolkata-half-marathon-2027",
+   "name": "Miles Kolkata Half Marathon 2027",
+   "url": "https://endurace.pro/events/india/kolkata/running/ifinish-miles-kolkata-half-marathon-2027-mkhm",
+   "city": "Kolkata",
+   "start_date": "2027-05-30",
+   "event_type": "half_marathon",
+   "organizer": "Miles Sports"
+  },
+  {
+   "id": "mutthu-marathon-2027",
+   "name": "Mutthu Marathon 2027",
+   "url": "https://bibly.run/events/mutthu-marathon-2027",
+   "city": "Kalipatti Pirivu",
+   "start_date": "2027-01-31",
+   "event_type": "marathon"
+  },
+  {
+   "id": "ndurox-fitness-race-jaipur-2027",
+   "name": "NDUROX Fitness Race Jaipur 2027",
+   "url": "https://www.endorfin.run/clubs/jaipurrunnersclub/events/ndurox-fitness-race",
+   "city": "Jaipur",
+   "start_date": "2027-01-03",
+   "event_type": "other",
+   "distances": [
+    "6 km"
+   ]
+  },
+  {
+   "id": "neat-everyday-10k-run-2027",
+   "name": "NEAT Everyday 10 km Run 2027",
+   "url": "https://www.neateveryday.com/pages/events",
+   "city": "Ahmedabad",
+   "start_date": "2027-01-31",
+   "event_type": "other",
+   "distances": [
+    "10 km"
+   ],
+   "organizer": "Neat Everyday"
+  },
+  {
+   "id": "porbandar-swimathon-2027",
+   "name": "Porbandar Swimathon 2027",
+   "url": "https://alpharacingsolution.com/e/porbandar-swimathon-2027",
+   "city": "Porbandar",
+   "start_date": "2027-01-09",
+   "event_type": "other",
+   "organizer": "Shree Ram Sea Swimming Club"
+  },
+  {
+   "id": "pune-grand-tour-2027",
+   "name": "Bajaj Pune Grand Tour 2027",
+   "url": "https://punegrandtour.in",
+   "city": "Pune",
+   "start_date": "2027-01-26",
+   "event_type": "cycling",
+   "end_date": "2027-01-31"
+  },
+  {
+   "id": "ranji-green-half-marathon-2027",
+   "name": "Ranji Green Half Marathon 2027",
+   "url": "https://ironmonk.fit/reg3122.php",
+   "city": "Phulbani",
+   "start_date": "2027-01-31",
+   "event_type": "half_marathon",
+   "organizer": "Public School, Phulbani and Rotary Club of Phulbani 3262"
+  },
+  {
+   "id": "romantika-uz-beas-2027",
+   "name": "Romantika Uz Beas 2027",
+   "url": "https://bharatalacrity.com/romantika-uz-beas",
+   "city": "Gagret",
+   "start_date": "2027-03-21",
+   "event_type": "cycling"
+  },
+  {
+   "id": "rotary-belagavi-half-marathon-2026",
+   "name": "Rotary Belagavi Half Marathon 2026",
+   "url": "https://runnersduniya.com/event/rotary-belagavi-half-marathon",
+   "city": "Belagavi",
+   "start_date": "2026-12-06",
+   "event_type": "half_marathon",
+   "organizer": "Rotary Club of Venugram Belgaum"
+  },
+  {
+   "id": "rotary-dokra-palanpur-half-marathon-2027",
+   "name": "Rotary Dokra Palanpur Half Marathon 2027",
+   "url": "https://lssports.in/palanpur-half-marathon-2027",
+   "city": "Palanpur",
+   "start_date": "2027-01-03",
+   "event_type": "half_marathon",
+   "organizer": "Rotary Club of Palanpur City and Dokra Running Club"
+  },
+  {
+   "id": "rotathon-bicholim-2027",
+   "name": "Rotathon Bicholim 2027",
+   "url": "https://konfhub.com/rotathon-2027",
+   "city": "Bicholim",
+   "start_date": "2027-01-03",
+   "event_type": "other"
+  },
+  {
+   "id": "rugged-rush-bengaluru-2027",
+   "name": "Rugged Rush Bengaluru 2027",
+   "url": "https://cornerclub.in/bangalore/events/fitness/rugged-rush-bengaluru-1098",
+   "city": "Bengaluru",
+   "start_date": "2027-03-14",
+   "event_type": "other"
+  },
+  {
+   "id": "rugged-rush-chennai-2027",
+   "name": "Rugged Rush Chennai 2027",
+   "url": "https://moku.coach/race-ratings/obstacles/ocr-rugged-rush-chennai-in",
+   "city": "Chennai",
+   "start_date": "2027-02-21",
+   "event_type": "other"
+  },
+  {
+   "id": "rugged-rush-mumbai-2027",
+   "name": "Rugged Rush Mumbai 2027",
+   "url": "https://moku.coach/race-ratings/obstacles/ocr-rugged-rush-mumbai-in",
+   "city": "Mumbai",
+   "start_date": "2027-01-31",
+   "event_type": "other"
+  },
+  {
+   "id": "run-insync-2027",
+   "name": "Run InSync 2027",
+   "url": "https://runinsync.in/about",
+   "city": "Pune",
+   "start_date": "2027-02-13",
+   "event_type": "half_marathon",
+   "organizer": "Adventures Beyond Barriers Foundation"
+  },
+  {
+   "id": "run2care-dombivli-2027",
+   "name": "Run2Care Dombivli 2027",
+   "url": "https://racemart.in/events/run2care-2027",
+   "city": "Dombivli",
+   "start_date": "2027-01-03",
+   "event_type": "half_marathon",
+   "organizer": "Rotary Club of Dombivli East"
+  },
+  {
+   "id": "rush-24-nagpur-2027",
+   "name": "Rush 24 Nagpur 2027",
+   "url": "https://www.tigerman.in/rush-24-nagpur-2027",
+   "city": "Nagpur",
+   "start_date": "2027-01-31",
+   "event_type": "cycling",
+   "organizer": "Tigerman Sports Pvt. Ltd."
+  },
+  {
+   "id": "rustic-run-2027",
+   "name": "Rustic Run 2027",
+   "url": "https://rusticrun.pfsindia.in",
+   "city": "Gurugram",
+   "start_date": "2027-01-10",
+   "event_type": "half_marathon",
+   "organizer": "Perfect Fitness Solutions Pvt Ltd"
+  },
+  {
+   "id": "sanand-half-marathon-2027",
+   "name": "Sanand Half Marathon 2027",
+   "url": "https://sanandrunfest.in",
+   "city": "Sanand",
+   "start_date": "2027-01-03",
+   "event_type": "half_marathon",
+   "organizer": "Chaturbhuj Jagannath Foundation"
+  },
+  {
+   "id": "sarmang-dehradun-marathon-2027",
+   "name": "Sarmang Dehradun Marathon 2027",
+   "url": "https://sarmangdehradunmarathon.sarmang.com",
+   "city": "Dehradun",
+   "start_date": "2027-10-03",
+   "event_type": "marathon"
+  },
+  {
+   "id": "sarmang-republic-day-run-2027",
+   "name": "Sarmang Republic Day Run 2027",
+   "url": "https://www.citywoofer.com/e/sarmang-republic-day-run",
+   "city": "Dehradun",
+   "start_date": "2027-01-26",
+   "event_type": "half_marathon",
+   "organizer": "Sarmang Society"
+  },
+  {
+   "id": "shahupuri-pride-run-2027",
+   "name": "Shahupuri Pride Run 2027",
+   "url": "https://racemart.in/events/shahupuri-pride-run-2027",
+   "city": "Satara",
+   "start_date": "2027-01-03",
+   "event_type": "half_marathon",
+   "organizer": "Shahupur Pride Foundation"
+  },
+  {
+   "id": "snow-marathon-kashmir-2027",
+   "name": "Snow Marathon Kashmir 2027",
+   "url": "https://www.kibisports.com/events/snow-marathon-kashmir-2027-408",
+   "city": "Gulmarg",
+   "start_date": "2027-02-14",
+   "event_type": "half_marathon"
+  },
+  {
+   "id": "snow-marathon-ladakh-2027",
+   "name": "Snow Marathon Ladakh 2027",
+   "url": "http://www.marathonrunnersdiary.com/races/international-marathons/snow-marathon-ladakh1.php",
+   "city": "Leh",
+   "start_date": "2027-03-07",
+   "event_type": "half_marathon"
+  },
+  {
+   "id": "sportives-kids-cyclothon-2027",
+   "name": "Sportives Kids Cyclothon 7.0",
+   "url": "https://www.sportives.in/event/kids-cyclothon-60-40/register",
+   "city": "Mumbai",
+   "start_date": "2027-02-07",
+   "event_type": "cycling",
+   "organizer": "Sportives"
+  },
+  {
+   "id": "sullia-half-marathon-2027",
+   "name": "Sullia Half Marathon 2027",
+   "url": "https://bibevents.com/events/sulliahalfmarathon",
+   "city": "Sullia",
+   "start_date": "2027-01-23",
+   "event_type": "half_marathon"
+  },
+  {
+   "id": "tata-steel-kapilash-half-marathon-2027",
+   "name": "Tata Steel Kapilash Half Marathon 2027",
+   "url": "https://blog.runindia.in/posts/4th-tata-steel-kapilash-half-marathon-in-january-2027",
+   "city": "Kapilash",
+   "start_date": "2027-01-09",
+   "event_type": "half_marathon"
+  },
+  {
+   "id": "glampies-intentionality-run-2027",
+   "name": "The Glampies Intentionality Run 2027",
+   "url": "https://bibevents.com/events/intentionalityrun",
+   "city": "Singanapalya",
+   "start_date": "2027-06-27",
+   "event_type": "ultra",
+   "distances": [
+    "5 km",
+    "10 km",
+    "21.0975 km",
+    "32 km",
+    "50 km",
+    "100 km"
+   ],
+   "organizer": "BeAthlit"
+  },
+  {
+   "id": "thrissur-cultural-capital-marathon-2027",
+   "name": "Thrissur Cultural Capital Marathon 2027",
+   "url": "https://www.asiaruncalendar.com/events/india/thrissur-cultural-capital-marathon-2027",
+   "city": "Thrissur",
+   "start_date": "2027-01-31",
+   "event_type": "marathon",
+   "organizer": "Endurance Athletes of Thrissur"
+  },
+  {
+   "id": "tigerman-triathlon-duathlon-2027",
+   "name": "Tigerman Triathlon and Duathlon 2027",
+   "url": "https://www.tigerman.in",
+   "city": "Ramtek",
+   "start_date": "2027-02-07",
+   "event_type": "triathlon",
+   "organizer": "Tigerman Sports Pvt. Ltd."
+  },
+  {
+   "id": "trimbak-ultra-2027",
+   "name": "The Trimbak Ultra 2027",
+   "url": "https://thejumpinggorilla.com/the-trimbak-ultra-2026",
+   "city": "Trimbak",
+   "start_date": "2027-11-27",
+   "event_type": "ultra",
+   "end_date": "2027-11-28",
+   "organizer": "The Jumping Gorilla"
+  },
+  {
+   "id": "tumakuru-half-marathon-2027",
+   "name": "Tumakuru Half Marathon 2027",
+   "url": "https://trainpacia.com/en-US/events/tumakuru-half-marathon-2027",
+   "city": "Tumakuru",
+   "start_date": "2027-01-31",
+   "event_type": "half_marathon"
+  },
+  {
+   "id": "vagamon-ultrail-2027",
+   "name": "Vagamon Ultrail 2027",
+   "url": "https://www.kibisports.com/events/vagamon-ultrail-2027-301",
+   "city": "Vagamon",
+   "start_date": "2027-01-09",
+   "event_type": "ultra",
+   "organizer": "Soles of Cochin"
+  },
+  {
+   "id": "vapi-half-marathon-2027",
+   "name": "Vapi Half Marathon 2027",
+   "url": "https://alpharacingsolution.com/e/vapi-half-marathon-2027",
+   "city": "Vapi",
+   "start_date": "2027-01-24",
+   "event_type": "half_marathon",
+   "organizer": "Rotary Vapi Riverside"
+  },
+  {
+   "id": "vssut-global-half-marathon-2027",
+   "name": "VSSUT Global Half Marathon 2027",
+   "url": "https://www.asiaruncalendar.com/events/india/vssut-global-half-marathon-2027-burla-odisha",
+   "city": "Burla",
+   "start_date": "2027-01-10",
+   "event_type": "half_marathon",
+   "organizer": "Veer Surendra Sai University of Technology"
+  },
+  {
+   "id": "yellow-ribbon-run-2027",
+   "name": "Yellow Ribbon Run 2027 Hyderabad",
+   "url": "https://www.fstr.in/event/yellow-ribbon-run-2027-hyderabad-2027",
+   "city": "Hyderabad",
+   "start_date": "2027-03-07",
+   "event_type": "other",
+   "distances": [
+    "3 km",
+    "5 km",
+    "10 km"
+   ],
+   "organizer": "Endometriosis Foundation Of India"
+  },
+  {
+   "id": "zoon-run-baramulla-2027",
+   "name": "Zoon Run Festival of Baramulla 2027",
+   "url": "https://zoonrun.in",
+   "city": "Baramulla",
+   "start_date": "2027-06-27",
+   "event_type": "half_marathon",
+   "organizer": "Baramulla Runners Association"
+  },
+  {
+   "id": "zuuperman-triathlon-2027",
+   "name": "Zuuperman Triathlon Series 2027",
+   "url": "https://konfhub.com/zuuperman-a-triathlon-series-2027",
+   "city": "Ahmedabad",
+   "start_date": "2027-01-17",
+   "event_type": "triathlon"
+  },
+  {
+   "id": "hyrox-noida-2027",
+   "name": "HYROX Noida 2027",
+   "url": "https://hyrox.com/event/hyrox-noida/",
+   "city": "Greater Noida",
+   "start_date": "2027-01-16",
+   "end_date": "2027-01-17",
+   "event_type": "other",
+   "organizer": "HYROX"
+  },
+  {
+   "id": "hyrox-bengaluru-2027",
+   "name": "HYROX Bengaluru 2027",
+   "url": "https://hyrox.com/event/hyrox-bengaluru/",
+   "city": "Bengaluru",
+   "start_date": "2027-05-19",
+   "end_date": "2027-05-23",
+   "event_type": "other",
+   "organizer": "HYROX"
+  },
+  {
+   "id": "devgad-coastal-run-2027",
+   "name": "Devgad Coastal Run 2027",
+   "url": "https://alpharacingsolution.com/e/devgad-hm-2027",
+   "city": "Devgad",
+   "start_date": "2027-01-31",
+   "event_type": "half_marathon",
+   "organizer": "Rotary Club of Mango City Devgad"
+  },
+  {
+   "id": "mit-wpu-aarohan-run-for-peace-2027",
+   "name": "MIT-WPU Aarohan Run for Peace 2027",
+   "url": "https://www.mepass.in/city/Pune/events/mit-wpu-aarohans-run-for-peace-marathon-2027",
+   "city": "Pune",
+   "start_date": "2027-01-24",
+   "event_type": "other",
+   "distances": [
+    "5 km",
+    "10 km"
+   ]
+  },
+  {
+   "id": "last-one-standing-womens-backyard-ultra-2027",
+   "name": "Last One Standing Women's Backyard Ultra 2027",
+   "url": "https://bigsbackyardultra.com/races/rajasthan-back-yard-ultra",
+   "city": "Pune",
+   "start_date": "2027-01-09",
+   "event_type": "ultra"
+  },
+  {
+   "id": "lucknow-half-marathon-2026",
+   "name": "Lucknow Half Marathon 2026",
+   "url": "https://www.citywoofer.com/e/lucknow-half-marathon-2026",
+   "city": "Lucknow",
+   "start_date": "2026-12-06",
+   "event_type": "half_marathon"
+  },
+  {
+   "id": "pinkathon-mumbai-2026",
+   "name": "Pinkathon Mumbai 2026",
+   "url": "https://pinkathon.life/mumbai/",
+   "city": "Mumbai",
+   "start_date": "2026-12-20",
+   "event_type": "ultra",
+   "distances": [
+    "3 km",
+    "5 km",
+    "10 km",
+    "50 km",
+    "75 km",
+    "100 km"
+   ],
+   "date_after": "mumbai"
+  },
+  {
+   "id": "pinkathon-bengaluru-2027",
+   "name": "Pinkathon Bengaluru 2027",
+   "url": "https://pinkathon.life/bengaluru/",
+   "city": "Bengaluru",
+   "start_date": "2027-01-24",
+   "event_type": "ultra",
+   "distances": [
+    "3 km",
+    "5 km",
+    "10 km",
+    "50 km",
+    "75 km",
+    "100 km"
+   ],
+   "date_after": "bengaluru"
+  },
+  {
+   "id": "pinkathon-hyderabad-2027",
+   "name": "Pinkathon Hyderabad 2027",
+   "url": "https://pinkathon.life/hyderabad/",
+   "city": "Hyderabad",
+   "start_date": "2027-01-31",
+   "event_type": "ultra",
+   "distances": [
+    "3 km",
+    "5 km",
+    "10 km",
+    "50 km",
+    "75 km",
+    "100 km"
+   ],
+   "date_after": "hyderabad"
+  },
+  {
+   "id": "pinkathon-ahmedabad-2027",
+   "name": "Pinkathon Ahmedabad 2027",
+   "url": "https://pinkathon.life/",
+   "city": "Ahmedabad",
+   "start_date": "2027-02-28",
+   "event_type": "ultra",
+   "distances": [
+    "3 km",
+    "5 km",
+    "10 km",
+    "50 km",
+    "75 km",
+    "100 km"
+   ],
+   "distances_from": "https://pinkathon.life/ahmedabad/",
+   "date_after": "ahmedabad"
+  },
+  {
+   "id": "pinkathon-delhi-2027",
+   "name": "Pinkathon Delhi 2027",
+   "url": "https://pinkathon.life/",
+   "city": "Delhi",
+   "start_date": "2027-03-07",
+   "event_type": "other",
+   "date_after": "delhi"
+  },
+  {
+   "id": "pinkathon-pune-2027",
+   "name": "Pinkathon Pune 2027",
+   "url": "https://pinkathon.life/",
+   "city": "Pune",
+   "start_date": "2027-03-21",
+   "event_type": "other",
+   "date_after": "pune"
+  },
+  {
+   "id": "pinkathon-kolkata-2027",
+   "name": "Pinkathon Kolkata 2027",
+   "url": "https://pinkathon.life/",
+   "city": "Kolkata",
+   "start_date": "2027-04-04",
+   "event_type": "other",
+   "date_after": "kolkata"
+  },
+  {
+   "id": "pinkathon-guwahati-2027",
+   "name": "Pinkathon Guwahati 2027",
+   "url": "https://pinkathon.life/",
+   "city": "Guwahati",
+   "start_date": "2027-04-18",
+   "event_type": "other",
+   "date_after": "guwahati"
+  },
+  {
+   "id": "pinkathon-chennai-2027",
+   "name": "Pinkathon Chennai 2027",
+   "url": "https://pinkathon.life/",
+   "city": "Chennai",
+   "start_date": "2027-08-01",
+   "event_type": "other",
+   "date_after": "chennai"
+  },
+  {
+   "id": "pinkathon-jaipur-2027",
+   "name": "Pinkathon Jaipur 2027",
+   "url": "https://pinkathon.life/",
+   "city": "Jaipur",
+   "start_date": "2027-09-12",
+   "event_type": "other",
+   "date_after": "jaipur"
+  },
+  {
+   "id": "pinkathon-varanasi-2027",
+   "name": "Pinkathon Varanasi 2027",
+   "url": "https://pinkathon.life/",
+   "city": "Varanasi",
+   "start_date": "2027-09-26",
+   "event_type": "other",
+   "date_after": "varanasi"
+  },
+  {
+   "id": "pinkathon-kochi-2027",
+   "name": "Pinkathon Kochi 2027",
+   "url": "https://pinkathon.life/kochi/",
+   "city": "Kochi",
+   "start_date": "2027-01-10",
+   "event_type": "ultra",
+   "distances": [
+    "3 km",
+    "5 km",
+    "10 km",
+    "50 km",
+    "75 km",
+    "100 km"
+   ],
+   "date_after": "kochi"
+  },
+  {
+   "id": "pinkathon-indore-2027",
+   "name": "Pinkathon Indore 2027",
+   "url": "https://pinkathon.life/indore/",
+   "city": "Indore",
+   "start_date": "2027-03-21",
+   "event_type": "ultra",
+   "distances": [
+    "3 km",
+    "5 km",
+    "10 km",
+    "50 km",
+    "75 km",
+    "100 km"
+   ],
+   "date_after": "indore"
+  },
+  {
+   "id": "hanumangarh-epic-2027",
+   "name": "Hanumangarh Epic 2027",
+   "url": "https://thehellrace.com/the-hell-race/bir-running-festival/",
+   "city": "Bir",
+   "start_date": "2027-05-29",
+   "end_date": "2027-05-30",
+   "event_type": "trail"
+  },
+  {
+   "id": "eaa-pune-triathlon-2027",
+   "name": "EAA Pune Triathlon 2027",
+   "url": "https://eaa-triathlon.com/events",
+   "city": "Pune",
+   "start_date": "2027-01-02",
+   "end_date": "2027-01-03",
+   "event_type": "triathlon"
+  },
+  {
+   "id": "tour-of-thekkady-2027",
+   "name": "Tour of Thekkady 2027",
+   "url": "https://www.tourofthekkady.com/",
+   "city": "Kottayam",
+   "start_date": "2027-01-30",
+   "event_type": "cycling"
+  },
+  {
+   "id": "aizawl-international-half-marathon-2027",
+   "name": "Aizawl International Half Marathon 2027",
+   "url": "https://newsable.asianetnews.com/india/mizoram-sets-stage-for-third-aizawl-international-half-marathon-2027-articleshow-529xzy6",
+   "city": "Aizawl",
+   "start_date": "2027-02-20",
+   "event_type": "half_marathon",
+   "organizer": "Government of Mizoram"
+  },
+  {
+   "id": "go-heritage-run-hampi-2027",
+   "name": "Go Heritage Run Hampi 2027",
+   "url": "https://www.goheritagerun.com/",
+   "city": "Hampi",
+   "start_date": "2027-01-24",
+   "event_type": "half_marathon",
+   "distances": [
+    "5 km",
+    "10 km",
+    "21.1 km"
+   ]
+  },
+  {
+   "id": "stauff-india-pargad-heritage-run-2027",
+   "name": "STAUFF India Pargad Heritage Run 2027",
+   "url": "https://evently.outplaysports.org/events/stauff-india-pargad-heritage-run-2027-mu4f12q1",
+   "city": "Kolhapur",
+   "start_date": "2027-06-06",
+   "event_type": "half_marathon",
+   "distances": [
+    "5 km",
+    "10 km",
+    "21.1 km"
+   ],
+   "organizer": "OutPlay Sports Foundation"
+  },
+  {
+   "id": "baramati-power-marathon-2027",
+   "name": "Baramati Power Marathon 2027",
+   "url": "https://www.bpmorg.com/",
+   "city": "Baramati",
+   "start_date": "2027-11-28",
+   "event_type": "marathon",
+   "distances": [
+    "5 km",
+    "10 km",
+    "21.0975 km",
+    "42.195 km"
+   ]
+  },
+  {
+   "id": "harriers-nallaram-marathon-2027",
+   "name": "Harriers Nallaram Marathon 2027",
+   "url": "https://www.novarace.in/events/harriers-nallaram-marathon-2027/",
+   "city": "Vadakkenchery",
+   "start_date": "2027-01-17",
+   "event_type": "half_marathon",
+   "distances": [
+    "1 km",
+    "5 km",
+    "10 km",
+    "21 km"
+   ]
+  },
+  {
+   "id": "karam-yokathon-2027",
+   "name": "Karam Yokathon",
+   "url": "https://yokathon.yokesociety.org/",
+   "city": "Nadukkallur",
+   "start_date": "2027-01-31",
+   "event_type": "half_marathon",
+   "organizer": "YOKE Society",
+   "distances": [
+    "5 km",
+    "10 km",
+    "21.1 km"
+   ]
+  },
+  {
+   "id": "goan-coastal-odyssey-2027",
+   "name": "The Goan Coastal Odyssey 2027",
+   "url": "https://www.goaopenwaterswimmingclub.com/swim-with-us/upcoming-events/the-goan-coastal-odyssey",
+   "city": "Morjim",
+   "start_date": "2027-01-10",
+   "event_type": "other",
+   "distances": [
+    "20 km"
+   ],
+   "organizer": "Goa Open Water Swimming Club"
+  },
+  {
+   "id": "aalam-deepam-duathlon-2027",
+   "name": "Aalam Deepam Duathlon 2027",
+   "url": "https://duathlon.chennaicyclists.com/event-details-registration/aalam-deepam-duathlon-2027",
+   "city": "Chennai",
+   "start_date": "2027-02-28",
+   "event_type": "other",
+   "organizer": "Chennai Cyclists"
+  },
+  {
+   "id": "dhubri-marathon-2027",
+   "name": "Dhubri Marathon 2027",
+   "url": "https://dhubrimarathon.com",
+   "city": "Dhubri",
+   "start_date": "2027-01-31",
+   "event_type": "marathon",
+   "distances": [
+    "5 km",
+    "10 km",
+    "21 km",
+    "42 km"
+   ]
+  },
+  {
+   "id": "dombivli-stadium-run-2027",
+   "name": "Dombivli Stadium Run 2027",
+   "url": "https://alpharacingsolution.com/e/Dombivli-Stadium-Run-2026",
+   "city": "Dombivli",
+   "start_date": "2027-01-31",
+   "event_type": "other",
+   "organizer": "Runner's Clan Foundation"
+  },
+  {
+   "id": "golden-pagoda-marathon-2027",
+   "name": "The Golden Pagoda Marathon 2027",
+   "url": "https://thegoldenpagoda.com/marathon-2027-in-india-arunachal-pradesh/",
+   "city": "Namsai",
+   "start_date": "2027-03-14",
+   "event_type": "marathon",
+   "distances": [
+    "5 km",
+    "10 km",
+    "21.097 km",
+    "42.195 km"
+   ]
+  },
+  {
+   "id": "healthon-half-marathon-patna-2027",
+   "name": "Healthon Half Marathon Patna 2027",
+   "url": "https://inexthealthon.com",
+   "city": "Patna",
+   "start_date": "2027-02-07",
+   "event_type": "half_marathon",
+   "distances": [
+    "2 km",
+    "5 km",
+    "10 km",
+    "21 km"
+   ],
+   "date_after": "patna"
+  },
+  {
+   "id": "healthon-half-marathon-meerut-2027",
+   "name": "Healthon Half Marathon Meerut 2027",
+   "url": "https://inexthealthon.com",
+   "city": "Meerut",
+   "start_date": "2027-02-14",
+   "event_type": "half_marathon",
+   "distances": [
+    "2 km",
+    "5 km",
+    "10 km",
+    "21 km"
+   ],
+   "date_after": "meerut"
+  },
+  {
+   "id": "hyfit-games-gujarat-2027",
+   "name": "HYFIT Games Gujarat 2027",
+   "url": "https://www.hyfitgames.com/find-your-race/ahmedabad",
+   "city": "Gandhinagar",
+   "start_date": "2027-02-14",
+   "event_type": "other"
+  },
+  {
+   "id": "hyfit-games-bengaluru-2027",
+   "name": "HYFIT Games Bengaluru 2027",
+   "url": "https://www.hyfitgames.com/find-your-race/bangalore-feb-2027",
+   "city": "Bengaluru",
+   "start_date": "2027-02-21",
+   "event_type": "other"
+  },
+  {
+   "id": "hyfit-games-mumbai-2027",
+   "name": "HYFIT Games Mumbai 2027",
+   "url": "https://www.hyfitgames.com/find-your-race/mumbai-mar-2027",
+   "city": "Mumbai",
+   "start_date": "2027-03-28",
+   "event_type": "other"
+  },
+  {
+   "id": "hyfit-games-hyderabad-2027",
+   "name": "HYFIT Games Hyderabad 2027",
+   "url": "https://www.hyfitgames.com/find-your-race/hyderabad",
+   "city": "Hyderabad",
+   "start_date": "2027-04-04",
+   "event_type": "other"
+  },
+  {
+   "id": "hyfit-games-delhi-2027",
+   "name": "HYFIT Games Delhi 2027",
+   "url": "https://www.hyfitgames.com/find-your-race/delhi-apr-2027",
+   "city": "New Delhi",
+   "start_date": "2027-04-25",
+   "event_type": "other"
+  },
+  {
+   "id": "hyfit-games-pune-2027",
+   "name": "HYFIT Games Pune 2027",
+   "url": "https://www.hyfitgames.com/find-your-race/pune-may-2027",
+   "city": "Pune",
+   "start_date": "2027-05-02",
+   "event_type": "other"
+  },
+  {
+   "id": "kochi-navy-cyclothon-2027",
+   "name": "Kochi Navy Cyclothon 2027",
+   "url": "https://kochinavycyclothon.in/event_details.html",
+   "city": "Kochi",
+   "start_date": "2027-01-10",
+   "event_type": "cycling",
+   "distances": [
+    "10 km",
+    "40 km",
+    "75 km"
+   ],
+   "organizer": "Indian Navy"
+  },
+  {
+   "id": "kivoindia-half-marathon-2027",
+   "name": "KivoIndia Half Marathon 2027",
+   "url": "https://www.kivoindiaevents.com/Get-More-Informations.php",
+   "city": "New Delhi",
+   "start_date": "2027-02-21",
+   "event_type": "half_marathon",
+   "distances": [
+    "3 km",
+    "5 km",
+    "10 km",
+    "21.1 km"
+   ]
+  },
+  {
+   "id": "mypragati-founder-run-2027",
+   "name": "MyPragati Founder Run 2027",
+   "url": "https://mypragati.in/mypragati-founder-run-2027",
+   "city": "Bengaluru",
+   "start_date": "2027-02-14",
+   "event_type": "other",
+   "organizer": "MyPragati"
+  },
+  {
+   "id": "nagar-cyclothon-2027",
+   "name": "Nagar Cyclothon 2027",
+   "url": "https://nagarcycling.com/service/nagar-cyclothon",
+   "city": "Ahilyanagar",
+   "start_date": "2027-01-10",
+   "event_type": "cycling"
+  },
+  {
+   "id": "raigad-cyclothon-2027",
+   "name": "Raigad Cyclothon 2027",
+   "url": "https://alpharacingsolution.com/e/raigad-cyclothon-2026",
+   "city": "Mahad",
+   "start_date": "2027-02-21",
+   "event_type": "cycling",
+   "organizer": "Cycling Youth Mahad"
+  },
+  {
+   "id": "run-for-a-girl-child-2027",
+   "name": "Run for a Girl Child 2027",
+   "url": "https://runforagirlchild.org",
+   "city": "Hyderabad",
+   "start_date": "2027-02-14",
+   "event_type": "other"
+  },
+  {
+   "id": "vibrant-vypin-marathon-2027",
+   "name": "Vibrant Vypin Marathon 2027",
+   "url": "https://www.ktgavypin.in/marathon",
+   "city": "Vypin",
+   "start_date": "2027-01-10",
+   "event_type": "other",
+   "distances": [
+    "1.5 km",
+    "4 km",
+    "10 km"
+   ],
+   "organizer": "KTGA Vypin"
+  },
+  {
+   "id": "uru-games-2027",
+   "name": "Kaizen Klub URU Games 2027",
+   "url": "https://www.liftr.fit/uru-games",
+   "city": "Bengaluru",
+   "start_date": "2027-01-31",
+   "event_type": "other"
+  },
+  {
+   "id": "walk2heal-walkathon-2027",
+   "name": "Walk2HEAL Walkathon 2027",
+   "url": "https://wegopals.zohobackstage.in/w2h27",
+   "city": "Bengaluru",
+   "start_date": "2027-01-10",
+   "event_type": "other"
+  },
+  {
+   "id": "kalsubai-vertical-challenge-2027",
+   "name": "Kalsubai Vertical Challenge 2027",
+   "url": "https://thejumpinggorilla.com/kalsubai-vertical-challenge/",
+   "city": "Kalsubai",
+   "start_date": "2027-03-20",
+   "event_type": "other"
+  },
+  {
+   "id": "endless-ascent-2027",
+   "name": "Endless Ascent 2027",
+   "url": "https://thejumpinggorilla.com/endless-ascent/",
+   "city": "Velha",
+   "start_date": "2027-10-23",
+   "end_date": "2027-10-24",
+   "event_type": "other"
+  },
+  {
+   "id": "mangalore-marathon-2027",
+   "name": "Mangalore Marathon 2027",
+   "url": "https://mangaloremarathon.com/",
+   "city": "Mangaluru",
+   "start_date": "2027-11-07",
+   "event_type": "other",
+   "organizer": "Mangalore Runners Club"
+  }
+ ]
+}
